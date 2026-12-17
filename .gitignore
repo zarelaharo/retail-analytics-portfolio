@@ -1,0 +1,21 @@
+# Personal coaching & local agent config (keep private)
+GEMINI.md
+
+# Private / raw business data (NEVER commit to GitHub!)
+02-cannabis-seed-to-shelf/data/raw/
+*.pii.csv
+*.private.*
+
+# Python environments & caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Generated local practice database (rebuildable via script)
+*.db
+
+# macOS & editor clutter
+.DS_Store
+.vscode/
+.idea/
