@@ -27,7 +27,7 @@
 ### Week 4 — Project 1 Launch + Python Intro
 - [x] Write 1-page business case study `README.md` (3 clear revenue/retention recommendations)
 - [x] Publish Project 1 on GitHub + Tableau Public + share LinkedIn post #1 *(GitHub & Tableau done — optional LinkedIn post ready anytime!)*
-- [ ] Complete first hands-on Python `pandas` notebook (loading CSVs, filtering, `groupby`)
+- [x] Complete first hands-on Python `pandas` notebook (loading CSVs, filtering, `groupby`)
 
 ---
 

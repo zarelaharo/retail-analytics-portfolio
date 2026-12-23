@@ -4,10 +4,13 @@ Bring this short checklist when you speak with the store owner/manager during **
 
 ---
 
-## 1. Quick System Discovery (Fill in)
-- **Retail POS System:** *(circle/note)* Cova / Greenline / Dutchie / Square / Shopify / Other: `________`
-- **Cultivation / Inventory Tracking:** Excel / Seed-to-Sale software / Manual logs / Other: `________`
-- **Export Format Available:** CSV / Excel (`.xlsx`) / PDF only *(we strongly want CSV or Excel!)*
+## 1. Quick System Discovery (Updated!)
+- **Retail POS System:** **TechPOS** *(Canadian cannabis POS — supports direct CSV exports via `Menu → Reports → View Report → Download Report`!)*
+- **Target TechPOS CSV Exports (6–12 months):**
+  1. **Product Sales / Order Details** (line items: SKU, category, brand/supplier, qty, price, discount, COGS, refunds)
+  2. **Member Transaction Details** (loyalty/repeat visits — *names/phones/emails will be stripped/hashed locally!*)
+  3. **Inventory / Stock Report** (on-hand qty, strains, THC/CBD potency, out-of-stock SKUs)
+- **Cultivation / In-House Flag:** Ask which **Brand / Supplier name** in TechPOS identifies their **in-house grown** products!
 - **Date Range Available:** `________` to `________` *(6–18 months is ideal)*
 
 ## 2. Dream Export Tables (Check what's possible)
