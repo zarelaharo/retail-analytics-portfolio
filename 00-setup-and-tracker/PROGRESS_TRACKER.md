@@ -21,12 +21,12 @@
 
 ### Week 3 — Project 1: Excel KPI Model & Tableau Dashboard
 - [ ] Build quick Excel summary sheet (margin, AOV, loyalty tier lift)
-- [ ] Build interactive **Retail Loyalty & Basket Dashboard** in Tableau Public
-- [ ] Add executive filters (Store, Category, Loyalty Tier, Date Range)
+- [x] Build interactive **Retail Loyalty & Basket Dashboard** in Tableau Public
+- [x] Add executive filters (Store, Category, Loyalty Tier, Date Range)
 
 ### Week 4 — Project 1 Launch + Python Intro
-- [ ] Write 1-page business case study `README.md` (3 clear revenue/retention recommendations)
-- [ ] Publish Project 1 on GitHub + Tableau Public + share LinkedIn post #1
+- [x] Write 1-page business case study `README.md` (3 clear revenue/retention recommendations)
+- [x] Publish Project 1 on GitHub + Tableau Public + share LinkedIn post #1 *(GitHub & Tableau done — optional LinkedIn post ready anytime!)*
 - [ ] Complete first hands-on Python `pandas` notebook (loading CSVs, filtering, `groupby`)
 
 ---
