@@ -31,24 +31,25 @@
 
 ---
 
-## Month 2: Flagship Real-World Capstone (Project 2 — Cannabis Seed-to-Shelf)
+## Month 2: Flagship Real-World Capstone (Project 2 — 4 Stakeholder Workstreams)
 
-### Week 5 — Data Discovery, Privacy & Cleaning Pipeline
-- [ ] Store raw exports locally inside `02-cannabis-seed-to-shelf/data/raw/` *(gitignored!)*
-- [ ] Build & run Python anonymization script (strip/hash PII, scale revenue if requested)
-- [ ] Load cleaned, privacy-safe tables into SQLite & verify data quality
+### Weeks 2–3 — Workstream 1: Optimal SKU Selection (BC Direct vs. Central Delivery)
+- [x] Research BC Direct Delivery vs. BCLDB Central Delivery rules & excise duty benchmarks (`bc_channel_benchmarks.md`)
+- [ ] Collect Dec 24 TechPOS CSVs + stakeholder cost/SKU inputs (`stakeholder_data_request.md`) into local `data/raw/` *(gitignored!)*
+- [ ] Clean TechPOS data (handle refunds, categories, potency/pack sizes) & build anonymized dataset
+- [ ] Build **Channel Unit Economics Model** (DD vs. Central Delivery) + **SKU Platform Fit Matrix**
 
-### Week 6 — Customer & Product Mix Analysis
-- [ ] Analyze repeat-buyer frequency, average basket size, and category preferences
-- [ ] Compare in-house grown SKUs vs. third-party SKUs (margin, velocity, sell-through)
+### Weeks 4–5 — Workstream 2: In-House vs. 3rd-Party Processing (Make-vs.-Buy)
+- [ ] Map fixed & variable costs (tolling, packaging, excise stamps, lab/QA, labour, overhead, freight)
+- [ ] Build dynamic **Make-vs.-Buy Break-Even Model** (exact monthly & annual volume thresholds per SKU)
 
-### Week 7 — Store Ops & Executive Tableau Dashboard
-- [ ] Analyze peak-hour sales patterns (staffing alignment) & stockout revenue impact
-- [ ] Build interactive **Seed-to-Shelf Executive Dashboard** on Tableau Public
+### Weeks 6–7 — Workstream 3: Sensitivity, Risk & Margin Stress-Testing
+- [ ] Build **Best-Case / Base-Case / Conservative** scenario engine (wholesale price, yield/waste, packaging, velocity)
+- [ ] Complete **Operational & Transition Risk Register** (lead times, re-registration, safety stock, QA bottlenecks)
 
-### Week 8 — MBA Executive Memo & Capstone Launch
-- [ ] Write 1-page decision memo for the store owner + gather their real feedback
-- [ ] Publish anonymized **Project 2 (Flagship Capstone)** on GitHub + LinkedIn post #2
+### Week 8 — Workstream 4: Vertical Integration Roadmap & Executive Launch
+- [ ] Quantify **Full-Stack Value Capture Waterfall** (Cultivation → Processing → Distribution → Retail)
+- [ ] Deliver **Phased Launch Roadmap** + **Post-Launch KPI Dashboard** (Private stakeholder pack + Anonymized Tableau Public portfolio!)
 
 ---
 

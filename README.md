@@ -7,7 +7,7 @@
 | # | Folder | Focus | Core Tools | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | **1** | [`01-retail-loyalty-sql-tableau/`](01-retail-loyalty-sql-tableau/README.md) | Retail Customer Loyalty & Basket Behavior ([Live Dashboard](https://public.tableau.com/views/Retail_loyalty/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)) | SQL (SQLite), Tableau Public, Python | **Completed** |
-| **2** | `02-cannabis-seed-to-shelf/` | Flagship Capstone: Vertically Integrated Retail & Cultivation Analytics | SQL, Python (`pandas`), Tableau Public | Planned (Weeks 5–8) |
+| **2** | [`02-cannabis-seed-to-shelf/`](02-cannabis-seed-to-shelf/README.md) | Flagship Capstone: BC Vertically Integrated Cannabis Commercial Strategy (4 Workstreams: Direct vs. Central Delivery, Make-vs.-Buy Break-Even, Risk Stress-Test, Launch Roadmap) | SQL, Python (`pandas`, `numpy`), Excel, Tableau Public | In Progress (Weeks 2–8) |
 | **3** | `03-rfm-segmentation-ab-test/` | Customer RFM Segmentation & Marketing Promo A/B Test | Python (`pandas`, `scipy`), SQL, Tableau Public | Planned (Weeks 9–10) |
 | **Web** | `portfolio-site/` | GitHub Pages Showcase Website | HTML/CSS / GitHub Pages | Planned (Week 11) |
 

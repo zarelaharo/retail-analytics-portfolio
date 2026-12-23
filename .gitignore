@@ -1,8 +1,9 @@
 # Personal coaching & local agent config (keep private)
 GEMINI.md
 
-# Private / raw business data (NEVER commit to GitHub!)
+# Private / raw business data & real stakeholder deliverables (NEVER commit to GitHub!)
 02-cannabis-seed-to-shelf/data/raw/
+02-cannabis-seed-to-shelf/private-stakeholder/
 *.pii.csv
 *.private.*
 
