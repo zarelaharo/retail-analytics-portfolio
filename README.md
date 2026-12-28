@@ -1,29 +1,40 @@
-# Customer & Retail Data Analyst Portfolio
+# Zarela Haro Flores — Retail & Customer Analytics Portfolio
 
-12-week hands-on portfolio built for **Customer & Retail Data Analyst** roles in Vancouver, BC.
+**MBA | B.Sc. Business Management Engineering | Vancouver, BC**  
+[LinkedIn](https://www.linkedin.com/in/julianazarela/) · [Tableau Public](https://public.tableau.com/views/Retail_loyalty/Dashboard1) · [Email](mailto:zarelaharo@gmail.com)
 
-## Portfolio Projects
+Applied analytics case studies combining **SQL, Python, Tableau, Power BI, and Excel** with firsthand Canadian retail operations and CRM campaign management experience. Each project focuses on measurable commercial decisions: loyalty ROI, gross-margin mix, market-basket bundling, and channel unit economics.
 
-| # | Folder | Focus | Core Tools | Status |
-| :--- | :--- | :--- | :--- | :--- |
-| **1** | [`01-retail-loyalty-sql-tableau/`](01-retail-loyalty-sql-tableau/README.md) | Retail Customer Loyalty & Basket Behavior ([Live Dashboard](https://public.tableau.com/views/Retail_loyalty/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)) | SQL (SQLite), Tableau Public, Python | **Completed** |
-| **2** | [`02-cannabis-seed-to-shelf/`](02-cannabis-seed-to-shelf/README.md) | Flagship Capstone: BC Vertically Integrated Cannabis Commercial Strategy (4 Workstreams: Direct vs. Central Delivery, Make-vs.-Buy Break-Even, Risk Stress-Test, Launch Roadmap) | SQL, Python (`pandas`, `numpy`), Excel, Tableau Public | In Progress (Weeks 2–8) |
-| **3** | `03-rfm-segmentation-ab-test/` | Customer RFM Segmentation & Marketing Promo A/B Test | Python (`pandas`, `scipy`), SQL, Tableau Public | Planned (Weeks 9–10) |
-| **Web** | `portfolio-site/` | GitHub Pages Showcase Website | HTML/CSS / GitHub Pages | Planned (Week 11) |
+---
 
-## Quick Local Commands (macOS)
+## Featured Projects
+
+| Project | Business Focus | Tools & Methods | Status |
+| :--- | :--- | :--- | :--- |
+| **[01. Vancouver Retail Customer Loyalty & Basket Behavior](01-retail-loyalty-sql-tableau/README.md)** | Loyalty-tier ROI, Private Label vs. National Brand margin mix, market-basket cross-sell bundles, and hourly store staffing optimization across 4 Metro Vancouver locations. | SQL (`SQLite`, CTEs, Window Functions, Self-Joins), Tableau Public, Python (`pandas`) | **Completed** · [Live Tableau Dashboard](https://public.tableau.com/views/Retail_loyalty/Dashboard1) |
+| **[02. BC Cannabis Commercial Strategy & Channel Unit Economics](02-cannabis-seed-to-shelf/README.md)** | Vertically integrated BC cannabis commercialization framework comparing BC Direct Delivery vs. BCLDB Central Delivery, excise duty impact, make-vs.-buy processing economics, and launch KPIs. | SQL, Python (`pandas`, `numpy`), Excel Financial Modeling, Tableau Public | **Active Research** *(Regulatory & Channel Benchmarks Published)* |
+
+---
+
+## Core Technical Stack
+
+- **Data Querying & Engineering:** SQL (`SQLite` — multi-table joins, CTEs, `CASE WHEN` segmentation, self-joins, `RANK()` & running-total window functions), Python (`pandas`, reproducible ETL & privacy anonymization)
+- **Business Intelligence & Reporting:** Tableau Public, Power BI, Microsoft Excel (PivotTables, lookups, unit-economics modeling), Google Analytics
+- **Domain Expertise:** Retail Loyalty & CRM Retention, Merchandising & Category P&L, Basket Affinity Analysis, Inventory & Margin Optimization
+
+---
+
+## Reproducing the Retail Loyalty Analysis Locally
 
 ```bash
-# Activate Python environment
-source .venv/bin/activate
+# Build the relational SQLite database (4 stores, 420 customers, 2,416 visits, 5,593 line items)
+python3 01-retail-loyalty-sql-tableau/build_retail_database.py
 
-# Rebuild the Week 1 retail practice database
-python3 01-retail-loyalty-sql-tableau/setup_practice_db.py
+# Run SQL KPI, margin, cohort, and market-basket analyses
+sqlite3 -header -column 01-retail-loyalty-sql-tableau/retail_loyalty.db < 01-retail-loyalty-sql-tableau/01_kpi_and_margin_analysis.sql
+sqlite3 -header -column 01-retail-loyalty-sql-tableau/retail_loyalty.db < 01-retail-loyalty-sql-tableau/02_cohort_basket_and_ranking_analysis.sql
 
-# Open interactive SQLite shell
-sqlite3 01-retail-loyalty-sql-tableau/retail_practice.db
+# Export Tableau-ready CSVs and run Python validation checks
+python3 01-retail-loyalty-sql-tableau/export_for_tableau.py
+python3 01-retail-loyalty-sql-tableau/03_python_validation_and_anonymization.py
 ```
-
-## Tracker & Checklists
-- [12-Week Progress Tracker](00-setup-and-tracker/PROGRESS_TRACKER.md)
-- [Cannabis Store Data Discovery & Privacy Checklist](00-setup-and-tracker/cannabis_data_discovery_checklist.md)

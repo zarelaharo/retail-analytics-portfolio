@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate a realistic Vancouver retail loyalty SQLite database for Week 1 drills & Project 1."""
+"""Build a reproducible SQLite relational database for the Vancouver Retail Loyalty & Basket Behavior analysis."""
 
 from __future__ import annotations
 
@@ -8,7 +8,7 @@ import pathlib
 import random
 import sqlite3
 
-DB_PATH = pathlib.Path(__file__).resolve().parent / "retail_practice.db"
+DB_PATH = pathlib.Path(__file__).resolve().parent / "retail_loyalty.db"
 
 
 def create_schema(conn: sqlite3.Connection) -> None:
@@ -162,7 +162,7 @@ def seed_data(conn: sqlite3.Connection) -> None:
         active_days = max(1, (end_date - signup).days)
 
         for _ in range(n_visits):
-            # Simulate realistic churn: some Guests/Members stop visiting late in the year
+            # Simulate realistic churn: some Guests stop visiting late in the year
             if tier == "Guest" and rng.random() < 0.35:
                 offset = rng.randint(0, max(1, min(active_days, 120)))
             else:

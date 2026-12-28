@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export clean, Tableau-ready CSV files from retail_practice.db for Project 1."""
+"""Export clean, Tableau-ready CSV files from retail_loyalty.db."""
 
 from __future__ import annotations
 
@@ -8,7 +8,7 @@ import pathlib
 import sqlite3
 
 PROJECT_DIR = pathlib.Path(__file__).resolve().parent
-DB_PATH = PROJECT_DIR / "retail_practice.db"
+DB_PATH = PROJECT_DIR / "retail_loyalty.db"
 OUT_DIR = PROJECT_DIR / "data"
 
 

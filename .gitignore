@@ -1,7 +1,4 @@
-# Personal coaching & local agent config (keep private)
-GEMINI.md
-
-# Private / raw business data & real stakeholder deliverables (NEVER commit to GitHub!)
+# Confidential & raw datasets (never commit raw POS or PII data)
 02-cannabis-seed-to-shelf/data/raw/
 02-cannabis-seed-to-shelf/private-stakeholder/
 *.pii.csv
@@ -13,10 +10,10 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
-# Generated local practice database (rebuildable via script)
+# Local SQLite databases (rebuildable via scripts)
 *.db
 
-# macOS & editor clutter
+# OS & editor files
 .DS_Store
 .vscode/
 .idea/

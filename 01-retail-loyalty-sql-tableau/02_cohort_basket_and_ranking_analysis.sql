@@ -1,11 +1,11 @@
 -- ============================================================================
--- WEEK 2 INTERMEDIATE SQL ANALYSIS (Project 1: Retail Loyalty & Basket Behavior)
+-- 02. Customer LTV, Repeat Cohorts, Market Basket & Hero SKU Ranking (SQLite)
 -- ============================================================================
 -- Run all queries:
---   sqlite3 -header -column 01-retail-loyalty-sql-tableau/retail_practice.db < 01-retail-loyalty-sql-tableau/week2_intermediate_analysis.sql
+--   sqlite3 -header -column 01-retail-loyalty-sql-tableau/retail_loyalty.db < 01-retail-loyalty-sql-tableau/02_cohort_basket_and_ranking_analysis.sql
 -- ============================================================================
 
--- 1. Customer Lifetime Value (LTV) Summary using a CTE
+-- 1. Customer Lifetime Value (LTV) Summary (CTE)
 WITH customer_spend AS (
     SELECT
         t.customer_id,
@@ -70,7 +70,7 @@ SELECT
 FROM monthly_sales
 ORDER BY month;
 
--- 5. Top 2 Revenue-Generating Products per Category (Chained CTE + RANK() Window Function)
+-- 5. Top 2 Revenue-Generating Hero SKUs per Category (Chained CTE + RANK())
 WITH product_sales AS (
     SELECT
         p.category,
